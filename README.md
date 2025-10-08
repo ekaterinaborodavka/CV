@@ -15,3 +15,6 @@ This is a personal resume page, fully built with **HTML and CSS**.
 git clone https://github.com/ekaterinaborodavka/CV.git
 
 2. Open index.html in your browser.
+
+## Live Demo
+[View Resume on Vercel](https://cv-ochre-two.vercel.app/)
